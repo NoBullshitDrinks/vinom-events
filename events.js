@@ -1,6 +1,6 @@
 /* =========================================================
    AGENDA ÉVÉNEMENTS GDD2 × VINOM — source de données
-   v3.3 — 04/11/2026
+   v3.4 — 30/11/2026
    Fichier partagé par index.html (6 mois) et agenda-3mois.html.
    ---------------------------------------------------------
    Deux modes :
@@ -301,6 +301,13 @@ const EVENTS = [
     Fournisseur:"Domaine Serge Laloue",
     Lieu:"GDD2 (sans doute)", Public:"Interne", Statut:"Confirmé",
     Composantes:"Tous les vendeurs attendus", Jauge:"", Lien:""
+  },
+  {
+    Date:"11/01/2027", Heure_debut:"10:00", Heure_fin:"18:00", Type:"SP",
+    Titre:"Salon Terra Nostrum — 3e édition",
+    Fournisseur:"Tutiac",
+    Lieu:"La Bonne Franquette, 2 rue des Saules / 18 rue Saint-Rustique, 75018 Paris (Montmartre)", Public:"B2B", Statut:"Confirmé",
+    Composantes:"Notre fournisseur vigneron Tutiac sera présent sur l'événement|Collectif d'une dizaine de caves coopératives, vins et terroirs|Master Class animée par David Orta, parrain de l'édition|Charlotte Vernet sur les volets marketing et prospection|Visite des vignes de Montmartre possible, sur inscription le jour J|Contact : Clémence Lafon — clemence.lafon@tutiac.com — 06 37 49 86 25", Jauge:"", Lien:"https://event.oandb.fr/fr/terra-nostrum-2027"
   },
   {
     Date:"13/01/2027", Heure_debut:"10:00", Heure_fin:"16:00", Type:"EV",
